@@ -1,0 +1,85 @@
+/* Fondo oscuro detrás del modal */
+.modal-overlay {
+  position: fixed;   /* 👈 Se queda fijo encima de toda la pantalla */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;  /* 👈 Súper alto para que tape todo */
+}
+
+/* Contenedor del modal */
+/* Contenedor del modal */
+.modal {
+  background: #1e4d4f;
+  padding: 2rem;
+  padding-bottom: 3.5rem;  
+  border-radius: 12px;
+  width: 400px;
+  color: white;
+  position: relative;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+
+  max-height: 90vh;   /* Limita la altura máxima */
+  overflow-y: auto;   /* Scroll interno si se pasa */
+}
+
+/* Botón de cerrar */
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #ff4d4d;
+  border: none;
+  color: white;
+  font-size: 18px;
+  padding: 4px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Inputs y textarea */
+.modal input,
+.modal textarea {
+  width: 100%;
+  margin: 8px 0 15px;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.submit-btn {
+  background: #25E0D6;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 15px;   
+}
+
+/* Botón en el Hero */
+.hero-btn {
+  margin-top: 20px;
+  background: #25E0D6;
+  color: #000;
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.error {
+  color: #ff4d4d;
+  font-size: 13px;
+  margin: -10px 0 10px;
+}

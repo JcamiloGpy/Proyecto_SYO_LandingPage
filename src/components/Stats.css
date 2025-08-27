@@ -1,0 +1,40 @@
+.stats {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #0f2c4d; /* azul oscuro */
+  padding: 40px 20px;
+  color: white;
+}
+
+.stat {
+  text-align: center;
+  flex: 1;
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.stat:last-child {
+  border-right: none; /* quita la línea al final */
+}
+
+.stat h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.stat p {
+  margin: 10px 0 0;
+  font-size: 1rem;
+  color: #ff6f61; /* rojo/naranja para destacar */
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #0f2c4d; /* azul oscuro */
+  padding: 40px 20px;
+  color: white;
+  border-top: 8px solid #fff; /* línea blanca gruesa */
+}
