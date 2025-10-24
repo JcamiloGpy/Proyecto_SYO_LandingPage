@@ -1,7 +1,7 @@
 import React from "react";
 import "./Footer.css";
 import { FaFacebookF, FaTwitter, FaInstagram, FaLinkedinIn } from "react-icons/fa";
-import logo from "../assets/logo.png"; // 👈 importa tu logo
+import logo from "../assets/logo.jpg"; // 👈 importa tu logo
 
 
 const Footer = () => {

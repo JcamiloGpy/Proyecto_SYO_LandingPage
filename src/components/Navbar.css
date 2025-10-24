@@ -1,54 +1,43 @@
 .navbar {
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
-  padding: 20px 40px;
+  padding: 0px 40px;
   background: white;
   box-shadow: 0 2px 5px rgba(0,0,0,0.1);
 }
 
-.logo {
-  font-size: 28px;
-  font-weight: bold;
+.left {
+  display: flex;
+  align-items: center;
+  gap: 20px;   /* 🔹 antes estaba más grande, ahora logo y menú están más cerca */
 }
 
-.logo-black {
-  color: black;
-}
-
-.logo-green {
-  color: green;
+.logo-img {
+  height: 200px;
+  width: auto;
+  cursor: pointer;
 }
 
 .nav-links {
   display: flex;
-  gap: 20px;
+  gap: 30px;  /* separación entre cada link */
   list-style: none;
 }
 
-.nav-links li {
-  cursor: pointer;
-  font-weight: 500;
-}
-
-.nav-links .active {
-  color: green;
-  border-bottom: 2px solid green;
-}
-
-.logo-img {
-  height: 80px;   /* Ajusta el tamaño de la imagen */
-  width: auto;    /* Mantiene proporción */
-  cursor: pointer;
-}
-
 .nav-links li a {
-  text-decoration: none;   /* quita la línea de abajo */
-  color: black;            /* o el color que quieras */
+  text-decoration: none;
+  color: black;
   font-weight: 500;
   transition: color 0.3s ease;
+  font-size: 15px;   
 }
 
 .nav-links li a:hover {
-  color: #25e0d6;          /* cambia el color al pasar el mouse */
+  color: #25e0d6;
+}
+
+.nav-links .active a {
+  color: green;
+  border-bottom: 2px solid green;
 }

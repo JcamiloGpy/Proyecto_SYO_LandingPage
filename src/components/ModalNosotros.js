@@ -1,6 +1,7 @@
-import React, { useState } from "react";
+import React, { useState, useEffect, useCallback } from "react";
+import ReactDOM from "react-dom";
 import "./ModalNosotros.css";
-import innovacion from "../assets/icon-innovacion.jpeg"; // importa tu imagen
+import innovacion from "../assets/icon-innovacion.jpeg";
 import conectividad from "../assets/icon-conectividad.jpg"; 
 import transparencia from "../assets/icon-transparencia.jpg"; 
 import eficiencia from "../assets/icon-eficiencia.jpg";
@@ -39,10 +40,31 @@ const ModalNosotros = ({ onClose }) => {
     setCurrentIndex((prev) => (prev === slides.length - 1 ? 0 : prev + 1));
   };
 
-  return (
-    <div className="modal-overlay">
-      <div className="modal-content">
-        <button className="modal-close" onClick={onClose}>
+  const handleClose = useCallback(() => {
+    if (typeof onClose === "function") onClose();
+  }, [onClose]);
+
+  useEffect(() => {
+    // bloquear scroll
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+
+    // cerrar con ESC
+    const handleKey = (e) => {
+      if (e.key === "Escape") handleClose();
+    };
+    window.addEventListener("keydown", handleKey);
+
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener("keydown", handleKey);
+    };
+  }, [handleClose]);
+
+  const modalContent = (
+    <div className="modal-overlay" onClick={handleClose}>
+      <div className="modal-content" onClick={(e) => e.stopPropagation()}>
+        <button className="modal-close" onClick={handleClose}>
           ✖
         </button>
 
@@ -78,6 +100,8 @@ const ModalNosotros = ({ onClose }) => {
       </div>
     </div>
   );
+
+  return ReactDOM.createPortal(modalContent, document.body);
 };
 
 export default ModalNosotros;

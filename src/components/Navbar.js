@@ -1,6 +1,7 @@
 import React from "react";
 import "./Navbar.css";
-import logo from "../assets/logo.png"; // importa tu imagen
+import logo from "../assets/logo.jpg"; // importa tu imagen
+//import logo from "../assets/textoLogo.png"; // importa tu imagen
 
 export default function Navbar() {
   return (

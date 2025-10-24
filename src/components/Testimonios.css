@@ -1,6 +1,6 @@
 /* Botón dentro de la sección */
 .testimonio-section {
-  background-color: rgba(111, 247, 255, 0.6);
+  background-color: #159e9e;
   padding: 50px 20px;
   text-align: center;
   position: relative; /* 🔹 importante para que el botón se ubique relativo a esta sección */
